@@ -12,7 +12,7 @@ Add your deployed project link here
 
 Example:
 
-https://your-live-demo-link.com
+[https://your-live-demo-link.com](https://frabjous-basbousa-3513d3.netlify.app/)
 
 ---
 
