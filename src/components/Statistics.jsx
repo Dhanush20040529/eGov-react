@@ -1,5 +1,5 @@
 import React from 'react'
-import statisticsBg from '../assets/statistics-bg.png'
+import statisticsBg from '../assets/statistics-bg.webp'
 
 const Statistics = () => {
   return (

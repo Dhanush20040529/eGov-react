@@ -17,12 +17,14 @@ function App() {
   return (
     <>
       <Header/>
-      <Hero/>
-      <Statistics/>
-      <Problem/>
-      <Sustainable/>
-      <Digit/>
-      <LatestAtEGov/>
+      <main>
+        <Hero/>
+        <Statistics/>
+        <Problem/>
+        <Sustainable/>
+        <Digit/>
+        <LatestAtEGov/>
+      </main>
       <Footer/>
     </>
   )

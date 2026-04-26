@@ -13,6 +13,7 @@ const Digit = () => {
           <div className="lg:w-1/2 w-full text-white">
             <img
               src={digitLogo}
+              loading="lazy"
               alt="DIGIT Logo"
               className="max-w-[220px] mb-8"
             />
@@ -40,6 +41,7 @@ const Digit = () => {
           <div className="lg:w-1/2 w-full text-center">
             <img
               src="https://placehold.co/580x500"
+              loading="lazy"
               alt="digit img"
               className="w-full max-w-full h-auto mx-auto"
             />

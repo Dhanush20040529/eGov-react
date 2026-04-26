@@ -38,6 +38,7 @@ const Header = () => {
                 <a href="#" className="flex items-center">
                 <img
                     src={logo}
+                    loading="lazy"
                     alt="logo"
                     className="w-[100px] h-[40px] object-contain"
                 />

@@ -18,12 +18,11 @@ function LatestAtEGov() {
     "Newsletter",
   ];
 
-  // category filter
   const categoryFilteredCards = newsData.newsCards.filter(
     (item) => item.category === activeCategory
   );
 
-  // search filter
+
   const filteredCards = categoryFilteredCards.filter((item) =>
     item.title.toLowerCase().includes(searchTerm.toLowerCase())
   );
@@ -87,16 +86,14 @@ function LatestAtEGov() {
                 key={item.id}
                 className="rounded-[28px] overflow-hidden bg-[#dfe8ef]"
               >
-                {/* image */}
                 <div>
                   <img
                     src={item.image}
                     alt={item.title}
+                    loading="lazy"
                     className="w-full h-[250px] object-cover"
                   />
                 </div>
-
-                {/* content */}
                 <div className="p-7">
                   <h3 className="text-[20px] font-semibold text-[#16246b] leading-[1.4] min-h-[90px]">
                     {item.title}

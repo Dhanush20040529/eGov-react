@@ -27,6 +27,7 @@ const Sustainable = () => {
             <div className="rounded-2xl overflow-hidden">
               <img
                 src="https://placehold.co/350x250"
+                 loading="lazy"
                 alt="card 1"
                 className="w-full block rounded-2xl"
               />
@@ -37,6 +38,7 @@ const Sustainable = () => {
             <div className="rounded-2xl overflow-hidden">
               <img
                 src="https://placehold.co/350x250"
+                 loading="lazy"
                 alt="card 2"
                 className="w-full block rounded-2xl"
               />

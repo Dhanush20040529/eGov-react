@@ -5,8 +5,8 @@ const Hero = () => {
   return (
     <section className="hero">
         <div
-            className="h-[80vh] bg-contain bg-right bg-no-repeat flex justify-center hidden lg:flex"
-            style={{ backgroundImage: `url(${heroBg})` }}
+            className="h-[90vh] bg-contain bg-right bg-no-repeat flex justify-center hidden lg:flex"
+            style={{ backgroundImage: `url(${heroBg}) ` }}
         >
             <div className='grid grid-cols-2 max-w-6xl text-[#0b1f5c]'>
                 <div className="flex flex-col items-start justify-center font-[350]">

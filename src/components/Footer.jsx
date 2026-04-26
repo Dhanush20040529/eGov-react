@@ -41,6 +41,7 @@ function Footer() {
             <div>
               <img
                 src={logo}
+                loading="lazy"
                 alt="eGov Logo"
                 className="w-[130px] mb-8"
               />
