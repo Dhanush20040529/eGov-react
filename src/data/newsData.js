@@ -1,16 +1,5 @@
-// src/data/newsData.js
-
 export const newsData = {
-  categories: [
-    "What's New",
-    "Articles",
-    "Whitepapers",
-    "Case Studies",
-    "Strategy Papers",
-    "News & Media",
-    "Videos",
-    "Newsletter",
-  ],
+  
 
   newsCards: [
     // What's New
